@@ -47,7 +47,7 @@ const jsonLd = {
       email: `mailto:${contact.email}`,
       telephone: contact.phone.replace(/\s/g, ""),
       address: { "@type": "PostalAddress", addressLocality: "Mombasa", addressCountry: "KE" },
-      sameAs: [contact.github, contact.linkedin, contact.portfolio],
+      sameAs: [contact.github, contact.linkedin],
       knowsAbout: ["Next.js", "React", "TypeScript", "Flutter", "React Native", "Node.js", "M-Pesa Daraja", "AI agents", "DevOps"],
     },
     {
