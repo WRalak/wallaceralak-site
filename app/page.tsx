@@ -158,7 +158,6 @@ export default function Home() {
               <a href={contact.whatsapp} className="underline underline-offset-[5px]">WhatsApp {contact.phone}</a>
               <a href={contact.linkedin} className="underline underline-offset-[5px]">LinkedIn</a>
               <a href={contact.github} className="underline underline-offset-[5px]">GitHub</a>
-              <a href={contact.portfolio} className="underline underline-offset-[5px]">Portfolio</a>
             </div>
             <ContactForm />
           </div>

@@ -16,7 +16,6 @@ export const contact = {
   whatsapp: "https://wa.me/254718600199",
   linkedin: "https://www.linkedin.com/in/wallace-ralak-bb66482b9",
   github: "https://github.com/WRalak",
-  portfolio: "https://wallace-portfolio-pi.vercel.app/",
 };
 
 export const taglines = [
