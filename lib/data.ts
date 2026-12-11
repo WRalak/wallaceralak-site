@@ -49,7 +49,16 @@ export const live: LiveProject[] = [
     ],
   },
   { name: "HAYA", url: "https://www.usehaya.com/", role: "SaaS for tour operators · contract, 2025", text: "Full-stack features in Next.js and Supabase, including AI-generated itineraries.", links: [] },
-  { name: "Tukai", url: "https://www.tukai.co/", role: "Events discovery · contract, 2025", text: "React Native front end with listings, categories and location-based discovery.", links: [] },
+  {
+    name: "Tukai",
+    url: "https://www.tukai.co/",
+    role: "Travel & outdoor experiences app · contract, 2025",
+    text: "React Native front end with listings, categories and location-based discovery for hikes, road trips and local communities. Live on Android and iPhone.",
+    links: [
+      { label: "Android app", href: "https://play.google.com/store/apps/details?id=com.tukaitravels.app" },
+      { label: "iPhone app", href: "https://apps.apple.com/us/app/tukai/id6751051486" },
+    ],
+  },
   { name: "Kontorva", url: "https://www.kontorva.com/", role: "Recruiter–developer matching · Tallinn, 2023–2026", text: "Features and APIs in React, Laravel and MySQL for a remote team in Estonia.", links: [] },
   { name: "Solgates", url: "https://solgates.com/", role: "Fashion storefront · contract, 2025", text: "Storefront rebuilt in Remix as part of a brand refresh.", links: [] },
 ];
