@@ -70,7 +70,7 @@ export default function SceneEffects() {
         const t = Math.min(1, y / (H * 0.9));
         const e = t * t * (3 - 2 * t);
         const d0 = Math.min(W * 0.46, H * 0.4, 300);
-        const d1 = Math.min(84, W * 0.16);
+        const d1 = W < 640 ? 44 : Math.min(84, W * 0.16);
         const d = lerp(d0, d1, e);
         const x = lerp(W / 2 - d / 2, W - d - Math.max(W * 0.03, 16), e);
         const yy = lerp(Math.max(70, H * 0.34 - d / 2), 64, e);
@@ -78,6 +78,7 @@ export default function SceneEffects() {
         sun.style.setProperty("--x", `${x}px`);
         sun.style.setProperty("--y", `${yy}px`);
         sun.style.setProperty("--ro", String(1 - e * 0.6));
+        sun.style.opacity = W < 640 ? String(1 - e) : "1";
 
         const doc = document.documentElement.scrollHeight - H;
         const p = doc > H ? Math.min(1, Math.max(0, (y - H) / (doc - H))) : 0;
@@ -127,7 +128,7 @@ export default function SceneEffects() {
           key={i}
           ref={(el) => { flareRefs.current[i] = el; }}
           aria-hidden
-          className={`flare pointer-events-none fixed z-0 rounded-full ${f.cls}`}
+          className={`flare pointer-events-none fixed z-0 hidden rounded-full sm:block ${f.cls}`}
         />
       ))}
       <div aria-hidden className="grain pointer-events-none fixed inset-0 z-[1] opacity-35 mix-blend-multiply" />
@@ -135,7 +136,8 @@ export default function SceneEffects() {
       {/* top bar */}
       <header className="fixed inset-x-0 top-0 z-10 flex h-12 items-center gap-4 bg-black px-[max(3vw,16px)] text-white sm:gap-6">
         <a href="#hello" className="mr-auto whitespace-nowrap text-[13px] font-medium uppercase tracking-[0.18em] sm:text-sm">
-          Wallace Ralak
+          <span className="sm:hidden">WR</span>
+          <span className="hidden sm:inline">Wallace Ralak</span>
         </a>
         <nav aria-label="Main" className="no-scrollbar flex gap-[18px] overflow-x-auto sm:gap-[30px]">
           {NAV.map((n) => (
