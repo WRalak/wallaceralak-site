@@ -31,6 +31,7 @@ export const services: Service[] = [
   { title: "Back ends & M-Pesa", text: "APIs, databases and payments that reconcile.", stack: "Node.js · NestJS · PostgreSQL · Daraja" },
   { title: "AI features & agents", text: "Assistants that answer from your own data, in English or Swahili.", stack: "Claude · OpenAI · RAG · MCP" },
   { title: "DevOps & security", text: "The same safe path from laptop to production, every time.", stack: "Docker · GitHub Actions · Vercel · Trivy" },
+  { title: "IT support", text: "Help when computers, email, networks or accounts stop working.", stack: "Setup · troubleshooting · email & domains · backups" },
   { title: "Project management", text: "Scope, people and deadlines kept in step.", stack: "Sprints · roadmaps · weekly updates" },
 ];
 
@@ -85,6 +86,7 @@ export const topics = [
   "M-Pesa or payments",
   "An AI feature or agent",
   "DevOps, hosting or security",
+  "IT support",
   "Project management",
   "Something else",
 ];
