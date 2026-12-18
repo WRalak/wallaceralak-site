@@ -202,9 +202,13 @@ export const projects: Project[] = [
     summary: "Storefront rebuilt in Remix as part of a brand refresh.",
     brief: "Solgates is a fashion brand selling online.",
     did: ["Rebuilt the storefront in Remix as part of a brand refresh."],
-    outcome: ["Live at solgates.com."],
-    stack: ["Remix", "E-commerce"],
-    links: [{ label: "Website", href: "https://solgates.com/" }],
+    outcome: ["Live at solgates.com, with a Solgates Seller app on Google Play for sellers to list streetwear and handle orders."],
+    stack: ["Remix", "E-commerce", "Mobile"],
+    links: [
+      { label: "Website", href: "https://solgates.com/" },
+      { label: "New storefront (staging)", href: "https://staging.solgates.com/" },
+      { label: "Seller app (Android)", href: "https://play.google.com/store/apps/details?id=com.solgates.app" },
+    ],
   },
 ];
 
@@ -214,7 +218,7 @@ export const products: Row[] = [
   { name: "Pesa", text: "Mobile-first financial app in Flutter with a realtime API and admin console.", href: gh + "pesa-app" },
   { name: "WalkTogether", text: "Fitness club SaaS with offline GPS tracking and payments.", href: gh + "WalkTogether" },
   { name: "Mtindo", text: "Kenyan fashion marketplace with a 3D clothing rail.", href: gh + "3Dapp" },
-  { name: "Carma", text: "Vehicle records and garage platform with a Claude-powered assistant." },
+  { name: "Carma", text: "Vehicle records and garage platform with a Claude-powered assistant.", href: "https://github.com/Carman-App" },
   { name: "CampusBot", text: "Swahili and English assistant answering from university documents." },
 ];
 
