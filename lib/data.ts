@@ -33,7 +33,7 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/wallace-ralak-bb66482b9",
   github: "https://github.com/WRalak",
   /** shown next to the form; change it if you promise something different */
-  responseTime: "Replies within 24 hours, Monday to Saturday (EAT)",
+  responseTime: "Available 24/7, any day of the week",
 };
 
 export const hero = {
