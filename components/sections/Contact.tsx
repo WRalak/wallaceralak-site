@@ -133,13 +133,20 @@ export default function Contact() {
               <label htmlFor="topic" className="label text-ink/70 block text-[10px]">
                 What do you need?
               </label>
-              <select id="topic" name="topic" className={`${field} pt-2`}>
+              <select
+                id="topic"
+                name="topic"
+                className={`${field} bg-signal cursor-pointer appearance-none pt-2 pr-8`}
+              >
                 {topics.map((t) => (
-                  <option key={t} className="bg-paper">
+                  <option key={t} className="bg-signal text-ink">
                     {t}
                   </option>
                 ))}
               </select>
+              <span aria-hidden className="pointer-events-none absolute right-0 bottom-3 text-[18px]">
+                ↓
+              </span>
             </div>
             <div className="relative">
               <textarea id="message" name="message" required placeholder=" " rows={4} className={`${field} resize-y`} />
