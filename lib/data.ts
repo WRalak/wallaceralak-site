@@ -47,6 +47,7 @@ export const live: LiveProject[] = [
       { label: "Creator onboarding", href: "https://ziarra.world/creator/onboarding?redirect=/creator/dashboard" },
     ],
   },
+  { name: "mcpforge", url: "https://mcpforge.dev/", role: "API-to-MCP server platform · 2026", text: "Frontend developer. Built the Next.js front end for a service that turns OpenAPI and Postman specs into hosted MCP servers for AI agents, on a Ruby back end.", links: [] },
   { name: "HAYA", url: "https://www.usehaya.com/", role: "SaaS for tour operators · contract, 2025", text: "Full-stack features in Next.js and Supabase, including AI-generated itineraries.", links: [] },
   {
     name: "Tukai",
