@@ -239,6 +239,38 @@ body {
   color: var(--color-ink);
 }
 
+/* ---------- scrollbar: hairline track, signal-orange thumb, follows the section theme ---------- */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-signal) var(--bg);
+}
+:root[data-theme="signal"] {
+  scrollbar-color: var(--color-ink) var(--bg);
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+  border-left: 1px solid var(--line);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-signal);
+  border: 3px solid var(--bg);
+  border-radius: 0;
+  min-height: 48px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fg);
+}
+:root[data-theme="signal"] ::-webkit-scrollbar-thumb {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-corner {
+  background: var(--bg);
+}
+
 /* ---------- misc ---------- */
 .no-scrollbar {
   scrollbar-width: none;

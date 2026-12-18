@@ -6,7 +6,7 @@ import { gsap, markIntroDone, reducedMotion } from "@/lib/animations";
 const MANIFEST = [
   ["Shipper", "Wallace Ralak"],
   ["Origin", "MBA · Mombasa, KE"],
-  ["Contents", "Web · Mobile · M-Pesa · AI"],
+  ["Contents", "Web · Mobile · Payments · AI"],
   ["Handling", "Checked, tracked, on time"],
   ["Status", "Cleared for departure"],
 ];
