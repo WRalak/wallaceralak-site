@@ -1,14 +1,30 @@
-export type Service = { title: string; text: string; stack: string };
-export type LiveProject = {
+// All site content lives here. Edit and push: Vercel rebuilds automatically.
+
+export type Link = { label: string; href: string };
+export type Offer = { title: string; text: string; stack: string[]; covers: string };
+export type Project = {
+  slug: string;
   name: string;
+  /** three-letter waybill code shown on the cover */
+  code: string;
   url: string;
+  kind: string;
+  year: string;
+  engagement: string;
   role: string;
-  text: string;
-  links: { label: string; href: string }[];
+  summary: string;
+  brief: string;
+  did: string[];
+  outcome: string[];
+  stack: string[];
+  links: Link[];
 };
 export type Row = { name: string; text: string; href?: string; meta?: string };
+export type Leg = { to: string; place: string; company: string; role: string; when: string };
 
 const gh = "https://github.com/WRalak/";
+
+export const siteUrl = "https://www.wallaceralak.co.ke";
 
 export const contact = {
   email: "wallaceralak@gmail.com",
@@ -16,51 +32,180 @@ export const contact = {
   whatsapp: "https://wa.me/254718600199",
   linkedin: "https://www.linkedin.com/in/wallace-ralak-bb66482b9",
   github: "https://github.com/WRalak",
+  /** shown next to the form; change it if you promise something different */
+  responseTime: "Replies within 24 hours, Monday to Saturday (EAT)",
 };
 
-export const taglines = [
-  "Full-stack software engineer in Mombasa",
-  "Websites, apps, payments and AI",
-  "Built in Kenya, shipped anywhere",
-];
+export const hero = {
+  lines: ["Software,", "shipped like", "cargo."],
+  proposition:
+    "Full-stack engineer in Mombasa building web and mobile apps, M-Pesa payments and AI agents: checked, tracked and delivered on time.",
+};
 
-export const services: Service[] = [
-  { title: "Websites & web apps", text: "Sites, storefronts, dashboards and SaaS platforms.", stack: "Next.js · React · TypeScript · Tailwind" },
-  { title: "Mobile apps", text: "Android and iOS from one codebase, tested before release.", stack: "Flutter · React Native · Expo · offline sync" },
-  { title: "Back ends & M-Pesa", text: "APIs, databases and payments that reconcile.", stack: "Node.js · NestJS · PostgreSQL · Daraja" },
-  { title: "AI features & agents", text: "Assistants that answer from your own data, in English or Swahili.", stack: "Claude · OpenAI · RAG · MCP" },
-  { title: "DevOps & security", text: "The same safe path from laptop to production, every time.", stack: "Docker · GitHub Actions · Vercel · Trivy" },
-  { title: "IT support", text: "Help when computers, email, networks or accounts stop working.", stack: "Setup · troubleshooting · email & domains · backups" },
-  { title: "Project management", text: "Scope, people and deadlines kept in step.", stack: "Sprints · roadmaps · weekly updates" },
-];
-
-export const live: LiveProject[] = [
+export const offers: Offer[] = [
   {
+    title: "Web & Mobile Apps",
+    text: "Websites, storefronts, dashboards and SaaS platforms, plus Android and iOS apps from one codebase, tested before release.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind", "Flutter", "React Native", "Expo", "Offline sync"],
+    covers: "Websites & web apps · Mobile apps",
+  },
+  {
+    title: "Payments & Backends",
+    text: "APIs, databases and M-Pesa payment flows that reconcile, so the money and the records always agree.",
+    stack: ["Node.js", "NestJS", "PostgreSQL", "M-Pesa Daraja", "Laravel", "Supabase"],
+    covers: "Back ends & M-Pesa",
+  },
+  {
+    title: "AI & Automation",
+    text: "Assistants and agents that answer from your own data, in English or Swahili, wired into the tools you already use.",
+    stack: ["Claude", "OpenAI", "RAG", "MCP", "Agents"],
+    covers: "AI features & agents",
+  },
+  {
+    title: "DevOps & Support",
+    text: "The same safe path from laptop to production, every time, and help when computers, email, networks or accounts stop working.",
+    stack: ["Docker", "GitHub Actions", "Vercel", "Trivy", "Email & domains", "Backups"],
+    covers: "DevOps & security · IT support",
+  },
+];
+
+/** Everything else I do, shown as tags under the four offers. */
+export const tags = [
+  "Project management",
+  "Sprints & roadmaps",
+  "Weekly updates",
+  "QA & testing",
+  "IT support",
+  "Email & domains",
+  "Security scanning",
+  "Swahili & English",
+];
+
+export const marquee = [
+  "Next.js",
+  "React Native",
+  "Flutter",
+  "M-Pesa Daraja",
+  "Node.js",
+  "PostgreSQL",
+  "AI agents",
+  "MCP",
+  "Docker",
+  "GitHub Actions",
+];
+
+export const projects: Project[] = [
+  {
+    slug: "ziarra",
     name: "Ziarra",
+    code: "ZRA",
     url: "https://ziarra.world/",
-    role: "Group travel platform · Ziara Global Ventures, 2026",
-    text: "Technical project manager and full-stack developer. 60+ merged commits: analytics, backend filtering, group booking and the creator onboarding flow.",
+    kind: "Group travel platform",
+    year: "2026",
+    engagement: "Ziara Global Ventures",
+    role: "Technical project manager & full-stack developer",
+    summary: "60+ merged commits across analytics, backend filtering, group booking and creator onboarding.",
+    brief: "Ziarra is a group travel platform with apps for travellers, a portal for businesses and a flow for creators who host trips.",
+    did: [
+      "Ran the project as technical project manager while building as a full-stack developer.",
+      "Shipped 60+ merged commits: analytics, backend filtering, group booking and the creator onboarding flow.",
+    ],
+    outcome: ["Live on Android and iPhone, with a business portal and creator onboarding on the web."],
+    stack: ["Full-stack web", "Mobile apps", "Analytics"],
     links: [
+      { label: "Website", href: "https://ziarra.world/" },
       { label: "Android app", href: "https://play.google.com/store/apps/details?id=com.app.ziara" },
       { label: "iPhone app", href: "https://apps.apple.com/ke/app/ziarra/id6748342447" },
       { label: "Business portal", href: "https://business.ziarra.world/" },
       { label: "Creator onboarding", href: "https://ziarra.world/creator/onboarding?redirect=/creator/dashboard" },
     ],
   },
-  { name: "mcpforge", url: "https://mcpforge.dev/", role: "API-to-MCP server platform · 2026", text: "Frontend developer. Built the Next.js front end for a service that turns OpenAPI and Postman specs into hosted MCP servers for AI agents, on a Ruby back end.", links: [] },
-  { name: "HAYA", url: "https://www.usehaya.com/", role: "SaaS for tour operators · contract, 2025", text: "Full-stack features in Next.js and Supabase, including AI-generated itineraries.", links: [] },
   {
+    slug: "mcpforge",
+    name: "mcpforge",
+    code: "MCP",
+    url: "https://mcpforge.dev/",
+    kind: "API-to-MCP server platform",
+    year: "2026",
+    engagement: "Frontend developer",
+    role: "Frontend developer",
+    summary: "Next.js front end for a service that turns API specs into hosted MCP servers for AI agents.",
+    brief:
+      "mcpforge takes an API spec (OpenAPI, Swagger, Postman and others) and turns it into a curated, hosted MCP server that AI agents such as Claude and Cursor can use.",
+    did: ["Built the Next.js front end on top of a Ruby back end."],
+    outcome: ["Live at mcpforge.dev, free during early access."],
+    stack: ["Next.js", "TypeScript", "Ruby back end", "MCP"],
+    links: [{ label: "Website", href: "https://mcpforge.dev/" }],
+  },
+  {
+    slug: "haya",
+    name: "HAYA",
+    code: "HYA",
+    url: "https://www.usehaya.com/",
+    kind: "SaaS for tour operators",
+    year: "2025",
+    engagement: "Contract",
+    role: "Full-stack developer",
+    summary: "Full-stack features in Next.js and Supabase, including AI-generated itineraries.",
+    brief: "HAYA is software for tour operators to run their trips and itineraries.",
+    did: ["Built full-stack features in Next.js and Supabase, including AI-generated itineraries."],
+    outcome: ["Live at usehaya.com."],
+    stack: ["Next.js", "Supabase", "AI"],
+    links: [{ label: "Website", href: "https://www.usehaya.com/" }],
+  },
+  {
+    slug: "tukai",
     name: "Tukai",
+    code: "TKI",
     url: "https://www.tukai.co/",
-    role: "Travel & outdoor experiences app · contract, 2025",
-    text: "React Native front end with listings, categories and location-based discovery for hikes, road trips and local communities. Live on Android and iPhone.",
+    kind: "Travel & outdoor experiences app",
+    year: "2025",
+    engagement: "Contract",
+    role: "React Native developer",
+    summary: "React Native front end with listings, categories and location-based discovery.",
+    brief:
+      "Tukai helps people in Kenya find hikes, road trips, camping and local communities, and join or host experiences.",
+    did: ["Built the React Native front end: listings, categories and location-based discovery."],
+    outcome: ["Live on Google Play and the App Store."],
+    stack: ["React Native", "Location", "Mobile"],
     links: [
+      { label: "Website", href: "https://www.tukai.co/" },
       { label: "Android app", href: "https://play.google.com/store/apps/details?id=com.tukaitravels.app" },
       { label: "iPhone app", href: "https://apps.apple.com/us/app/tukai/id6751051486" },
     ],
   },
-  { name: "Kontorva", url: "https://www.kontorva.com/", role: "Recruiter–developer matching · Tallinn, 2023–2026", text: "Features and APIs in React, Laravel and MySQL for a remote team in Estonia.", links: [] },
-  { name: "Solgates", url: "https://solgates.com/", role: "Fashion storefront · contract, 2025", text: "Storefront rebuilt in Remix as part of a brand refresh.", links: [] },
+  {
+    slug: "kontorva",
+    name: "Kontorva",
+    code: "KTV",
+    url: "https://www.kontorva.com/",
+    kind: "Recruiter–developer matching",
+    year: "2023–26",
+    engagement: "Remote · Tallinn, Estonia",
+    role: "Software developer",
+    summary: "Features and APIs in React, Laravel and MySQL for a remote team in Estonia.",
+    brief: "Kontorva matches recruiters with software developers.",
+    did: ["Built features and APIs in React, Laravel and MySQL as part of a remote team based in Tallinn."],
+    outcome: ["Three years shipping with a distributed team across two time zones."],
+    stack: ["React", "Laravel", "MySQL"],
+    links: [{ label: "Website", href: "https://www.kontorva.com/" }],
+  },
+  {
+    slug: "solgates",
+    name: "Solgates",
+    code: "SGT",
+    url: "https://solgates.com/",
+    kind: "Fashion storefront",
+    year: "2025",
+    engagement: "Contract",
+    role: "Front-end developer",
+    summary: "Storefront rebuilt in Remix as part of a brand refresh.",
+    brief: "Solgates is a fashion brand selling online.",
+    did: ["Rebuilt the storefront in Remix as part of a brand refresh."],
+    outcome: ["Live at solgates.com."],
+    stack: ["Remix", "E-commerce"],
+    links: [{ label: "Website", href: "https://solgates.com/" }],
+  },
 ];
 
 export const products: Row[] = [
@@ -81,12 +226,21 @@ export const sites: Row[] = [
   { name: "SmartSeason", text: "Field-monitoring demo with admin and agent logins.", href: "https://smartseason-app.vercel.app/" },
 ];
 
-export const experience: Row[] = [
-  { name: "Ziara Global Ventures", text: "Technical project manager & full-stack developer · Kenya", meta: "2026" },
-  { name: "Kontorva", text: "Software developer · remote, Tallinn, Estonia", meta: "2023–26" },
-  { name: "Valhko", text: "AI developer, building agents · remote, UK", meta: "2025" },
-  { name: "Gracify Technologies", text: "Mobile developer & QA on MyLook · Yaoundé, Cameroon", meta: "2025" },
-  { name: "Freelance", text: "HAYA, Tukai, Solgates, Rahdo Realtors, MASQ and others", meta: "2025–" },
+/** Experience, oldest first, written as legs of one itinerary out of Mombasa. */
+export const itinerary: Leg[] = [
+  { to: "EE", place: "Tallinn, Estonia · remote", company: "Kontorva", role: "Software developer", when: "2023–26" },
+  { to: "CM", place: "Yaoundé, Cameroon", company: "Gracify Technologies", role: "Mobile developer & QA on MyLook", when: "2025" },
+  { to: "GB", place: "United Kingdom · remote", company: "Valhko", role: "AI developer, building agents", when: "2025" },
+  { to: "∞", place: "Anywhere", company: "Freelance", role: "HAYA, Tukai, Solgates, Rahdo Realtors, MASQ and others", when: "2025–" },
+  { to: "KE", place: "Kenya", company: "Ziara Global Ventures", role: "Technical project manager & full-stack developer", when: "2026" },
+];
+
+/** Plain facts used as proof. Add real client results and quotes here when you have them. */
+export const proof = [
+  { figure: "60+", label: "merged commits on Ziarra" },
+  { figure: "4", label: "countries shipped for: Kenya, UK, Estonia, Cameroon" },
+  { figure: "6", label: "live products I helped build, two of them in both app stores" },
+  { figure: "3 yrs", label: "with a remote team in Tallinn" },
 ];
 
 export const topics = [
