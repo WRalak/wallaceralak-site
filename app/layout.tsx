@@ -25,7 +25,7 @@ const mono = localFont({
 });
 
 const description =
-  "Wallace Ralak is a full-stack software engineer in Mombasa, Kenya, building web and mobile apps, M-Pesa payment flows, AI agents and DevOps for businesses in Kenya and abroad.";
+  "Wallace Ralak is a full-stack software engineer in Mombasa, Kenya, building web and mobile apps, M-Pesa, Paystack and Flutterwave payments, AI agents and DevOps for businesses in Kenya and abroad.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -61,7 +61,7 @@ const jsonLd = {
       telephone: contact.phone.replace(/\s/g, ""),
       address: { "@type": "PostalAddress", addressLocality: "Mombasa", addressCountry: "KE" },
       sameAs: [contact.github, contact.linkedin],
-      knowsAbout: ["Next.js", "React", "TypeScript", "Flutter", "React Native", "Node.js", "M-Pesa Daraja", "AI agents", "MCP", "DevOps"],
+      knowsAbout: ["Next.js", "React", "TypeScript", "Flutter", "React Native", "Node.js", "M-Pesa Daraja", "Paystack", "Flutterwave", "AI agents", "MCP", "DevOps"],
     },
     {
       "@type": "ProfessionalService",

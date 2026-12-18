@@ -39,7 +39,7 @@ export const contact = {
 export const hero = {
   lines: ["Software,", "shipped like", "cargo."],
   proposition:
-    "Full-stack engineer in Mombasa building web and mobile apps, M-Pesa payments and AI agents: checked, tracked and delivered on time.",
+    "Full-stack engineer in Mombasa building web and mobile apps, payments (M-Pesa, Paystack, Flutterwave) and AI agents: checked, tracked and delivered on time.",
 };
 
 export const offers: Offer[] = [
@@ -51,9 +51,9 @@ export const offers: Offer[] = [
   },
   {
     title: "Payments & Backends",
-    text: "APIs, databases and M-Pesa payment flows that reconcile, so the money and the records always agree.",
-    stack: ["Node.js", "NestJS", "PostgreSQL", "M-Pesa Daraja", "Laravel", "Supabase"],
-    covers: "Back ends & M-Pesa",
+    text: "APIs, databases and payment flows with M-Pesa, Paystack and Flutterwave (mobile money and cards) that reconcile, so the money and the records always agree.",
+    stack: ["M-Pesa Daraja", "Paystack", "Flutterwave", "Node.js", "NestJS", "PostgreSQL", "Laravel", "Supabase"],
+    covers: "Back ends & payments: M-Pesa, Paystack, Flutterwave",
   },
   {
     title: "AI & Automation",
@@ -86,6 +86,8 @@ export const marquee = [
   "React Native",
   "Flutter",
   "M-Pesa Daraja",
+  "Paystack",
+  "Flutterwave",
   "Node.js",
   "PostgreSQL",
   "AI agents",
@@ -250,7 +252,7 @@ export const proof = [
 export const topics = [
   "A website or web app",
   "A mobile app (Flutter or React Native)",
-  "M-Pesa or payments",
+  "Payments (M-Pesa, Paystack, Flutterwave)",
   "An AI feature or agent",
   "DevOps, hosting or security",
   "IT support",
